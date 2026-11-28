@@ -2,6 +2,10 @@
 
 const STORE = "recipes-kb:recipes";
 const KEY_STORE = "recipes-kb:apikey";
+const DELETED_STORE = "recipes-kb:deleted";
+function loadDeleted() {
+  try { return JSON.parse(localStorage.getItem(DELETED_STORE)) || []; } catch { return []; }
+}
 const MODEL = "claude-sonnet-5-5";
 const $ = (id) => document.getElementById(id);
 const views = ["list", "recipe", "edit", "settings"];
@@ -96,10 +100,12 @@ function openRecipe(id) {
   const ul = el("ul");
   r.ingredients.forEach((i) => ul.append(el("li", i)));
   box.append(ul);
-  box.append(el("h3", "Steps"));
-  const ol = el("ol");
-  r.steps.forEach((s) => ol.append(el("li", s)));
-  box.append(ol);
+  if (r.steps.length) {
+    box.append(el("h3", "Steps"));
+    const ol = el("ol");
+    r.steps.forEach((s) => ol.append(el("li", s)));
+    box.append(ol);
+  }
   if (r.notes) { box.append(el("h3", "Notes")); box.append(el("p", r.notes)); }
   const actions = el("div", null, "no-print");
   const edit = el("button", "Edit"); edit.onclick = () => openEdit(r.id);
@@ -158,6 +164,9 @@ $("recipe-form").onsubmit = (e) => {
 $("btn-delete").onclick = () => {
   if (!confirm("Delete this recipe permanently?")) return;
   recipes = recipes.filter((x) => x.id !== editingId);
+  const gone = loadDeleted();
+  gone.push(editingId);
+  localStorage.setItem(DELETED_STORE, JSON.stringify(gone));
   save();
   renderList();
   show("list");
@@ -283,3 +292,19 @@ $("btn-settings").onclick = () => { keyStatus(); show("settings"); };
 $("btn-settings-back").onclick = () => show("list");
 
 renderList();
+
+/* Seed recipes from recipes.json in the repo. Adds only recipes not already
+   saved here and not deleted by the user; local edits are never overwritten. */
+fetch("recipes.json", { cache: "no-cache" })
+  .then((r) => (r.ok ? r.json() : []))
+  .then((seed) => {
+    const gone = loadDeleted();
+    let added = 0;
+    seed.forEach((r) => {
+      if (recipes.some((x) => x.id === r.id) || gone.includes(r.id)) return;
+      recipes.push(r);
+      added++;
+    });
+    if (added) { save(); renderList(); }
+  })
+  .catch(() => {});
