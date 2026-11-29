@@ -27,8 +27,14 @@
       "1 tsp cinnamon"
     ],
     "steps": [],
-    "tags": ["dessert", "pumpkin", "bars", "fall"],
-    "notes": "No method written on the original page."
+    "tags": [
+      "dessert",
+      "pumpkin",
+      "bars",
+      "fall"
+    ],
+    "notes": "No method written on the original page.",
+    "sourceUrl": ""
   },
   {
     "id": "pumpkin-cheesecake-bars-short",
@@ -50,8 +56,14 @@
       "1½ tsp pumpkin spice"
     ],
     "steps": [],
-    "tags": ["dessert", "pumpkin", "bars", "fall"],
-    "notes": "Earlier, shorter version of the pumpkin cheesecake bars. No method written."
+    "tags": [
+      "dessert",
+      "pumpkin",
+      "bars",
+      "fall"
+    ],
+    "notes": "Earlier, shorter version of the pumpkin cheesecake bars. No method written.",
+    "sourceUrl": ""
   },
   {
     "id": "cinnamon-sugar-pumpkin-muffins",
@@ -75,8 +87,14 @@
       "½ tsp cinnamon"
     ],
     "steps": [],
-    "tags": ["muffins", "pumpkin", "fall", "baking"],
-    "notes": "No method, bake time, temperature or cinnamon-sugar topping amounts written on the original page."
+    "tags": [
+      "muffins",
+      "pumpkin",
+      "fall",
+      "baking"
+    ],
+    "notes": "No method, bake time, temperature or cinnamon-sugar topping amounts written on the original page.",
+    "sourceUrl": ""
   },
   {
     "id": "marry-me-snickerdoodles",
@@ -108,8 +126,13 @@
       "Roll cookie balls in the cinnamon sugar to coat.",
       "Bake 10 min at 350°F."
     ],
-    "tags": ["cookies", "dessert", "baking"],
-    "notes": "Original lists the dry and wet ingredients but not the mixing order; steps 1-2 are the implied order."
+    "tags": [
+      "cookies",
+      "dessert",
+      "baking"
+    ],
+    "notes": "Original lists the dry and wet ingredients but not the mixing order; steps 1-2 are the implied order.",
+    "sourceUrl": ""
   },
   {
     "id": "donuts",
@@ -137,13 +160,19 @@
       "Sprinkle flour on the surface.",
       "Pull and stretch for fluffy donuts."
     ],
-    "tags": ["donuts", "dessert", "yeast", "baking"],
-    "notes": "No rise time, cutting, or frying/baking instructions written on the original page."
+    "tags": [
+      "donuts",
+      "dessert",
+      "yeast",
+      "baking"
+    ],
+    "notes": "No rise time, cutting, or frying/baking instructions written on the original page.",
+    "sourceUrl": ""
   },
   {
     "id": "snowman-cookies",
     "title": "Snowman Cookies",
-    "source": "",
+    "source": "Chelsweets",
     "servings": "",
     "prep": "",
     "cook": "13 min",
@@ -172,13 +201,19 @@
       "Roll dough, cut out faces and chill 15 min.",
       "Bake at 350°F for 13 min."
     ],
-    "tags": ["cookies", "christmas", "dessert", "baking"],
-    "notes": "No buttercream method written on the original page."
+    "tags": [
+      "cookies",
+      "christmas",
+      "dessert",
+      "baking"
+    ],
+    "notes": "No buttercream method written on the original page.",
+    "sourceUrl": "https://chelsweets.com/snowman-cookies/"
   },
   {
     "id": "oatmeal-creme-pie",
     "title": "Oatmeal Creme Pie",
-    "source": "",
+    "source": "Chelsweets",
     "servings": "",
     "prep": "",
     "cook": "9 min",
@@ -207,13 +242,19 @@
       "Bake at 350°F for 9 min.",
       "Flatten gently while warm."
     ],
-    "tags": ["cookies", "dessert", "baking", "oatmeal"],
-    "notes": "No filling method written. Check amounts against the original: dark brown sugar (2 cup) and baking soda (2 Tsp) are as written but look high."
+    "tags": [
+      "cookies",
+      "dessert",
+      "baking",
+      "oatmeal"
+    ],
+    "notes": "No filling method written. Check amounts against the original: dark brown sugar (2 cup) and baking soda (2 Tsp) are as written but look high.",
+    "sourceUrl": "https://chelsweets.com/oatmeal-sandwich-cookies/"
   },
   {
     "id": "gingerbread-faces",
     "title": "Gingerbread Faces",
-    "source": "",
+    "source": "Chelsweets",
     "servings": "",
     "prep": "",
     "cook": "11 min",
@@ -238,13 +279,19 @@
       "Roll dough and cut out faces.",
       "Bake at 350°F for 11 min."
     ],
-    "tags": ["cookies", "christmas", "dessert", "baking"],
-    "notes": "Can freeze for 1 month. The steps say to add an egg but the ingredient list has no egg (likely 1 egg)."
+    "tags": [
+      "cookies",
+      "christmas",
+      "dessert",
+      "baking"
+    ],
+    "notes": "Can freeze for 1 month. The steps say to add an egg but the ingredient list has no egg (likely 1 egg).",
+    "sourceUrl": "https://chelsweets.com/gingerbread-cookies-with-royal-icing/"
   },
   {
     "id": "christmas-pinwheel",
     "title": "Christmas Pinwheel Cookies",
-    "source": "",
+    "source": "Chelsweets",
     "servings": "",
     "prep": "",
     "cook": "13 min",
@@ -270,8 +317,14 @@
       "Chill until firm, then slice.",
       "Bake at 350°F for 13 min."
     ],
-    "tags": ["cookies", "christmas", "dessert", "baking"],
-    "notes": "Temperature is written \"350\"; the last digit is slightly unclear on the original."
+    "tags": [
+      "cookies",
+      "christmas",
+      "dessert",
+      "baking"
+    ],
+    "notes": "Temperature is written \"350\"; the last digit is slightly unclear on the original.",
+    "sourceUrl": "https://chelsweets.com/swirled-christmas-cookies/"
   },
   {
     "id": "fantasy-fudge",
@@ -295,7 +348,13 @@
       "Take off the heat and stir in chocolate chips, fluff and vanilla.",
       "Pour into the pan and let sit 3 hours."
     ],
-    "tags": ["fudge", "candy", "dessert", "christmas"],
-    "notes": ""
+    "tags": [
+      "fudge",
+      "candy",
+      "dessert",
+      "christmas"
+    ],
+    "notes": "",
+    "sourceUrl": ""
   }
 ]

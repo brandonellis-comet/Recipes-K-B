@@ -95,6 +95,14 @@ function openRecipe(id) {
   const meta = [r.source && `From: ${r.source}`, r.servings && `Serves: ${r.servings}`,
     r.prep && `Prep: ${r.prep}`, r.cook && `Cook: ${r.cook}`].filter(Boolean).join(" · ");
   if (meta) box.append(el("p", meta, "meta"));
+  if (r.sourceUrl && /^https?:\/\//i.test(r.sourceUrl)) {
+    const p = el("p", "Source: ", "meta");
+    const a = document.createElement("a");
+    a.href = r.sourceUrl; a.target = "_blank"; a.rel = "noopener noreferrer";
+    a.textContent = r.sourceUrl;
+    p.append(a);
+    box.append(p);
+  }
   if (r.tags.length) box.append(el("p", r.tags.map((t) => "#" + t).join(" "), "meta"));
   box.append(el("h3", "Ingredients"));
   const ul = el("ul");
@@ -119,6 +127,7 @@ function openRecipe(id) {
 function fillForm(r) {
   $("f-title").value = r.title || "";
   $("f-source").value = r.source || "";
+  $("f-sourceurl").value = r.sourceUrl || "";
   $("f-servings").value = r.servings || "";
   $("f-prep").value = r.prep || "";
   $("f-cook").value = r.cook || "";
@@ -146,6 +155,7 @@ $("recipe-form").onsubmit = (e) => {
     id: editingId || uid(),
     title: $("f-title").value.trim(),
     source: $("f-source").value.trim(),
+    sourceUrl: $("f-sourceurl").value.trim(),
     servings: $("f-servings").value.trim(),
     prep: $("f-prep").value.trim(),
     cook: $("f-cook").value.trim(),
@@ -269,7 +279,7 @@ $("import-input").onchange = async (e) => {
     let added = 0;
     incoming.forEach((r) => {
       if (!r || !r.title || !Array.isArray(r.ingredients) || !Array.isArray(r.steps)) return;
-      const clean = { id: r.id || uid(), title: String(r.title), source: r.source || "", servings: r.servings || "",
+      const clean = { id: r.id || uid(), title: String(r.title), source: r.source || "", sourceUrl: r.sourceUrl || "", servings: r.servings || "",
         prep: r.prep || "", cook: r.cook || "", ingredients: r.ingredients.map(String), steps: r.steps.map(String),
         tags: (r.tags || []).map(String), notes: r.notes || "" };
       const i = recipes.findIndex((x) => x.id === clean.id);
@@ -301,7 +311,12 @@ fetch("recipes.json", { cache: "no-cache" })
     const gone = loadDeleted();
     let added = 0;
     seed.forEach((r) => {
-      if (recipes.some((x) => x.id === r.id) || gone.includes(r.id)) return;
+      const have = recipes.find((x) => x.id === r.id);
+      if (have) {
+        if (!have.sourceUrl && r.sourceUrl) { have.sourceUrl = r.sourceUrl; have.source = have.source || r.source; added++; }
+        return;
+      }
+      if (gone.includes(r.id)) return;
       recipes.push(r);
       added++;
     });
