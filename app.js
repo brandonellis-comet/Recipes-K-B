@@ -163,6 +163,7 @@ $("recipe-form").onsubmit = (e) => {
     steps: lines($("f-steps").value),
     tags: $("f-tags").value.split(",").map((t) => t.trim().toLowerCase()).filter(Boolean),
     notes: $("f-notes").value.trim(),
+    edited: true,
   };
   const i = recipes.findIndex((x) => x.id === r.id);
   if (i >= 0) recipes[i] = r; else recipes.push(r);
@@ -313,7 +314,11 @@ fetch("recipes.json", { cache: "no-cache" })
     seed.forEach((r) => {
       const have = recipes.find((x) => x.id === r.id);
       if (have) {
-        if (!have.sourceUrl && r.sourceUrl) { have.sourceUrl = r.sourceUrl; have.source = have.source || r.source; added++; }
+        if (!have.edited && (have.rev || 0) < (r.rev || 0)) {
+          recipes[recipes.indexOf(have)] = r; added++;   // newer repo version, no local edits
+        } else if (!have.sourceUrl && r.sourceUrl) {
+          have.sourceUrl = r.sourceUrl; have.source = have.source || r.source; added++;
+        }
         return;
       }
       if (gone.includes(r.id)) return;

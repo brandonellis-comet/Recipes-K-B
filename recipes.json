@@ -34,7 +34,8 @@
       "fall"
     ],
     "notes": "No method written on the original page.",
-    "sourceUrl": ""
+    "sourceUrl": "",
+    "rev": 1
   },
   {
     "id": "pumpkin-cheesecake-bars-short",
@@ -63,7 +64,8 @@
       "fall"
     ],
     "notes": "Earlier, shorter version of the pumpkin cheesecake bars. No method written.",
-    "sourceUrl": ""
+    "sourceUrl": "",
+    "rev": 1
   },
   {
     "id": "cinnamon-sugar-pumpkin-muffins",
@@ -94,7 +96,8 @@
       "baking"
     ],
     "notes": "No method, bake time, temperature or cinnamon-sugar topping amounts written on the original page.",
-    "sourceUrl": ""
+    "sourceUrl": "",
+    "rev": 1
   },
   {
     "id": "marry-me-snickerdoodles",
@@ -132,7 +135,8 @@
       "baking"
     ],
     "notes": "Original lists the dry and wet ingredients but not the mixing order; steps 1-2 are the implied order.",
-    "sourceUrl": ""
+    "sourceUrl": "",
+    "rev": 1
   },
   {
     "id": "donuts",
@@ -167,15 +171,16 @@
       "baking"
     ],
     "notes": "No rise time, cutting, or frying/baking instructions written on the original page.",
-    "sourceUrl": ""
+    "sourceUrl": "",
+    "rev": 1
   },
   {
     "id": "snowman-cookies",
     "title": "Snowman Cookies",
     "source": "Chelsweets",
-    "servings": "",
-    "prep": "",
-    "cook": "13 min",
+    "servings": "About 24 cookies (2½ in circles)",
+    "prep": "20 min",
+    "cook": "12-14 min",
     "ingredients": [
       "COOKIES",
       "¾ cup unsalted butter, soft",
@@ -192,14 +197,24 @@
       "1 Tbsp vanilla",
       "½ tsp salt",
       "3½ cup icing sugar",
-      "¼ cup whipping cream"
+      "¼ cup whipping cream",
+      "DECORATIONS (from source)",
+      "1 cup white or coarse sanding sugar",
+      "Round black sprinkles",
+      "Orange gel food colouring",
+      "Optional: red or pink heart sprinkles for cheeks"
     ],
     "steps": [
-      "Beat butter and cream cheese, then add sugar, egg and vanilla.",
-      "Mix in dry ingredients.",
-      "Split batch in 2 and chill 2 hours.",
-      "Roll dough, cut out faces and chill 15 min.",
-      "Bake at 350°F for 13 min."
+      "Beat butter and cream cheese until smooth. Add sugar and mix on medium-high a couple of minutes until lighter. Add egg and vanilla.",
+      "Whisk the dry ingredients, then add to the wet in two additions, mixing on low until just combined.",
+      "Split the batch in 2, wrap, and flatten to a rectangle about ½ in thick. Chill 2 hours (or 30 min in the freezer).",
+      "Preheat oven to 350°F. Line 2 baking sheets.",
+      "Roll one portion out on a floured surface to ⅓ in thick. Cut 2½ in circles (the faces) and place about 1 in apart. Chill the cut-outs 15 min.",
+      "Bake at 350°F for 13 min (source: 12-14), rotating halfway. Pull before the edges brown. Cool on the pan 15 min, then on a wire rack.",
+      "Re-roll scraps and repeat with the second portion.",
+      "Buttercream (source): beat butter 30 sec, mix in vanilla and salt, then gradually add icing sugar and whipping cream and beat until combined. Too thick: add cream 1 Tbsp at a time. Too thin: add icing sugar ¼ cup at a time.",
+      "Tint about ¼ cup buttercream orange for the carrot noses. Put the white in a piping bag with a large round tip (Wilton 1A) and the orange in a small bag.",
+      "Decorate once cool: pipe a thin layer of white on a cookie, press it into sanding sugar, add black sprinkle eyes and mouth (heart sprinkles for cheeks), and pipe an orange nose."
     ],
     "tags": [
       "cookies",
@@ -207,16 +222,17 @@
       "dessert",
       "baking"
     ],
-    "notes": "No buttercream method written on the original page.",
-    "sourceUrl": "https://chelsweets.com/snowman-cookies/"
+    "notes": "Matches the source recipe. Decorating, buttercream method and yield added from the source. Frosted cookies keep 2 days at room temperature, 5 days in the fridge, 1 month frozen.",
+    "sourceUrl": "https://chelsweets.com/snowman-cookies/",
+    "rev": 2
   },
   {
     "id": "oatmeal-creme-pie",
     "title": "Oatmeal Creme Pie",
     "source": "Chelsweets",
-    "servings": "",
-    "prep": "",
-    "cook": "9 min",
+    "servings": "About 32 sandwich cookies (double batch)",
+    "prep": "15 min + browning butter",
+    "cook": "8-9 min per tray",
     "ingredients": [
       "COOKIES",
       "1 cup brown butter",
@@ -236,11 +252,15 @@
       "½ Tsp salt"
     ],
     "steps": [
-      "Beat butter and sugar, then add eggs and vanilla.",
-      "Fold in dry ingredients.",
-      "Scoop 1 Tbsp balls.",
-      "Bake at 350°F for 9 min.",
-      "Flatten gently while warm."
+      "Brown the butter (source): melt 2 cups cold unsalted butter in a light-coloured pan over medium heat, stirring constantly, 5-6 min until golden with toasted brown bits and a nutty smell. Pour into a heatproof bowl at once. Refrigerate about 30 min until room temperature. Measure 1 cup for the cookies and ⅔ cup for the filling.",
+      "Preheat oven to 350°F. Line 2 baking sheets.",
+      "Beat brown butter and dark brown sugar on medium-high until fluffy, then add eggs and vanilla.",
+      "Fold in the dry ingredients until just combined. Dough will be thick.",
+      "Scoop 1 Tbsp balls, about 1½-2 in apart.",
+      "Bake at 350°F for 9 min (source: 8-9), one tray at a time, until the edges are set and the centres are puffed but soft.",
+      "Flatten gently while warm with the bottom of a glass. Cool on the pan 10 min, then on a wire rack.",
+      "Filling (source): beat brown butter and cream cheese until combined, then mix in icing sugar, vanilla and salt on low until smooth.",
+      "Pipe filling onto the flat side of one cookie and top with a second cookie of similar size."
     ],
     "tags": [
       "cookies",
@@ -248,20 +268,23 @@
       "baking",
       "oatmeal"
     ],
-    "notes": "No filling method written. Check amounts against the original: dark brown sugar (2 cup) and baking soda (2 Tsp) are as written but look high.",
-    "sourceUrl": "https://chelsweets.com/oatmeal-sandwich-cookies/"
+    "notes": "Your card is a DOUBLE batch of the source recipe (source single batch: ½ cup brown butter, 1 cup dark brown sugar, 1 egg, 1 tsp vanilla, 1¼ cup flour, ¾ cup oats, 1 tsp baking soda, ½ tsp cinnamon, ½ tsp salt; makes about 16 sandwiches). So the 2 cup sugar and 2 Tsp baking soda are correct. Brown butter and filling steps added from the source. Storage: assembled cookies up to 1 week in the fridge, 1 month frozen. Source allows regular butter instead of brown butter.",
+    "sourceUrl": "https://chelsweets.com/oatmeal-sandwich-cookies/",
+    "rev": 2
   },
   {
     "id": "gingerbread-faces",
     "title": "Gingerbread Faces",
     "source": "Chelsweets",
-    "servings": "",
-    "prep": "",
-    "cook": "11 min",
+    "servings": "About 36 cookies (2 in cutters)",
+    "prep": "30 min",
+    "cook": "10-11 min",
     "ingredients": [
+      "COOKIES",
       "½ cup unsalted butter, soft",
       "¾ cup sugar",
       "¼ cup light brown sugar",
+      "1 large egg (added from source: missing on your card)",
       "¼ cup molasses",
       "2¼ cup flour",
       "2 Tsp ginger",
@@ -269,15 +292,26 @@
       "½ Tsp baking soda",
       "½ Tsp nutmeg",
       "¼ Tsp cloves",
-      "¼ Tsp salt"
+      "¼ Tsp salt",
+      "ROYAL ICING (from source)",
+      "3½ cups powdered sugar",
+      "3 Tbsp meringue powder",
+      "⅓ cup water, room temperature (plus extra for thinning)",
+      "2 Tbsp vanilla or almond extract",
+      "Red, green and black gel food colouring"
     ],
     "steps": [
-      "Beat butter and sugars for about 2 min.",
-      "Mix in egg + molasses.",
-      "Add dry ingredients and mix till combined.",
-      "Split batch in 2 and chill for 1 hr.",
-      "Roll dough and cut out faces.",
-      "Bake at 350°F for 11 min."
+      "Beat butter and sugars for about 2 min until lighter.",
+      "Mix in egg and molasses.",
+      "Add dry ingredients and mix on low until just combined. Dough will be thick.",
+      "Split batch in 2, wrap, and flatten to about ½ in thick. Chill 1 hr (or freeze 15 min).",
+      "Preheat oven to 350°F. Line 2 baking sheets.",
+      "Roll one portion to ¼ in thick on floured plastic wrap and cut out faces, about 2 in apart. Chilling the cut-outs 15 min reduces spreading.",
+      "Bake at 350°F for 11 min (source: 10-11), middle rack, one sheet at a time. Pull when the edges are set and the centres still look slightly soft.",
+      "Rest on the pan about 15 min, then cool on a wire rack. Re-roll scraps with the second portion.",
+      "Royal icing (source): whisk powdered sugar and meringue powder. Add water and extract, mix low then medium until stiff peaks, then add water 1 Tbsp at a time to soft peaks.",
+      "Set aside thick white for faces and swirls, and colour small portions red, green and black. Thin the remaining white with water 1 tsp at a time to flood consistency.",
+      "Outline with thick icing, flood with thin, and let dry a few hours until firm."
     ],
     "tags": [
       "cookies",
@@ -285,16 +319,17 @@
       "dessert",
       "baking"
     ],
-    "notes": "Can freeze for 1 month. The steps say to add an egg but the ingredient list has no egg (likely 1 egg).",
-    "sourceUrl": "https://chelsweets.com/gingerbread-cookies-with-royal-icing/"
+    "notes": "Can freeze for 1 month. Your card's steps mention an egg but its ingredient list had none: the source uses 1 large egg, so it was added. Royal icing and cutting details added from the source.",
+    "sourceUrl": "https://chelsweets.com/gingerbread-cookies-with-royal-icing/",
+    "rev": 2
   },
   {
     "id": "christmas-pinwheel",
     "title": "Christmas Pinwheel Cookies",
     "source": "Chelsweets",
-    "servings": "",
-    "prep": "",
-    "cook": "13 min",
+    "servings": "About 20 cookies",
+    "prep": "20 min",
+    "cook": "12-14 min",
     "ingredients": [
       "1 cup unsalted butter",
       "1¼ cup sugar",
@@ -309,13 +344,17 @@
       "Red and green food colouring"
     ],
     "steps": [
-      "Beat butter and sugar, then add egg and extracts.",
-      "Mix in dry ingredients.",
-      "Divide in 3: red, green, plain. Wrap and chill.",
-      "Roll each out and stack: green, white, then red on top.",
-      "Roll into a log and press into the sprinkles.",
-      "Chill until firm, then slice.",
-      "Bake at 350°F for 13 min."
+      "Beat butter and sugar on medium-high for a couple of minutes until lighter in colour.",
+      "Add egg and extracts (almond + vanilla). Mix on medium, scraping the bowl.",
+      "Mix in dry ingredients on low until just combined. Dough will be thick.",
+      "Divide in 3 equal portions: leave one plain, colour one red, one green (gel colouring; use a spatula, not hands). Wrap each, flatten to a rectangle about ⅓ in thick, and chill (30 min fridge, 10 min freezer, or overnight).",
+      "Preheat oven to 350°F. Line 2 baking sheets.",
+      "Roll each portion into a rectangle about 7 x 12 in. Stack on parchment: green on the bottom, white in the middle, red on top. Roll gently with the rolling pin to bond the layers.",
+      "Trim the edges. Cut one long side at a slight angle so there is a little less red than green. Roll into a tight log from the angled edge and press the green over the seam.",
+      "Roll the log in 1 cup Christmas sprinkles until fully coated, pressing gently. Chill until firm (coat before chilling so sprinkles stick).",
+      "Slice about ⅓ in thick. Place 2 in apart on the sheets. If the log softens, chill 15-30 min first.",
+      "Bake 350°F for 12-14 min (your card says 13), one sheet at a time, rotating halfway. Pull before the edges brown; slightly underbaked is better.",
+      "Rest on the pan 15 min, then cool on a wire rack."
     ],
     "tags": [
       "cookies",
@@ -323,8 +362,9 @@
       "dessert",
       "baking"
     ],
-    "notes": "Temperature is written \"350\"; the last digit is slightly unclear on the original.",
-    "sourceUrl": "https://chelsweets.com/swirled-christmas-cookies/"
+    "notes": "Matches the source recipe. Method details, yield and times added from the source. Storage: baked cookies 5 days airtight or 1 month frozen; dough 2 days fridge or 1 month frozen. Keep dough cold when rolling and slicing.",
+    "sourceUrl": "https://chelsweets.com/swirled-christmas-cookies/",
+    "rev": 2
   },
   {
     "id": "fantasy-fudge",
@@ -355,6 +395,7 @@
       "christmas"
     ],
     "notes": "",
-    "sourceUrl": ""
+    "sourceUrl": "",
+    "rev": 1
   }
 ]
