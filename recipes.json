@@ -885,5 +885,458 @@
     ],
     "notes": "No oven needed.",
     "rev": 1
+  },
+  {
+    "id": "cs-meringue-cookies",
+    "title": "Meringue Cookies",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/meringue-cookies/",
+    "servings": "About 36 (1½ in)",
+    "prep": "15 min",
+    "cook": "2 hr at 200°F + 1 hr in oven",
+    "ingredients": [
+      "4 large egg whites, room temp",
+      "¼ tsp cream of tartar (optional)",
+      "1 cup superfine or granulated sugar",
+      "½ tsp vanilla or almond extract (optional)",
+      "Gel food colouring (optional)"
+    ],
+    "steps": [
+      "Heat oven to 200°F. Line 2 sheets with parchment. Make sure bowl and whisk are grease-free.",
+      "Whip whites until bubbly, add cream of tartar, beat to soft peaks.",
+      "Add sugar 1 Tbsp at a time on medium-low, then speed up. Add extract near stiff peaks and beat until stiff and glossy. Add colour if using.",
+      "Pipe 1½ in dollops, about 1 in apart.",
+      "Bake 2 hr, turn off the oven and leave inside 1 hr.",
+      "Cool fully. Store airtight at room temperature up to a week."
+    ],
+    "tags": [
+      "meringue",
+      "cookies",
+      "dessert",
+      "gluten-free"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-marbled-cookies",
+    "title": "Marbled Cookies",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/marbled-cookies/",
+    "servings": "About 24 (3 in)",
+    "prep": "30 min",
+    "cook": "14-17 min",
+    "ingredients": [
+      "DOUGH",
+      "¾ cup unsalted butter, room temp",
+      "½ cup cream cheese, room temp",
+      "1½ cups sugar",
+      "1 large egg, room temp",
+      "2 tsp vanilla",
+      "2 tsp maple extract (optional)",
+      "3¼ cups flour",
+      "1 Tbsp cornstarch",
+      "1 tsp salt",
+      "½ tsp baking powder",
+      "COLOUR",
+      "Red, orange, yellow and green gel colouring"
+    ],
+    "steps": [
+      "Preheat to 350°F. Line 2 sheets.",
+      "Beat butter and cream cheese smooth, add sugar, beat until lighter.",
+      "Mix in egg, vanilla and maple extract.",
+      "Whisk dry ingredients, mix in on low until just combined.",
+      "Divide dough in 4 and colour red, orange, yellow, green.",
+      "Tear pieces of each colour, arrange randomly, roll flat and fold gently. Stop before the colours blend.",
+      "Roll to ⅓ in, cut 2-3 in rounds, 1 in apart. Chill 15 min (5 in the freezer).",
+      "Bake 14-17 min on the middle rack until edges are set but not browned. Cool 15 min on pan, then on a rack."
+    ],
+    "tags": [
+      "cookies",
+      "fall",
+      "sugar cookies",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-buttercream-turkey-cookies",
+    "title": "Buttercream Turkey Cookies",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/buttercream-turkey-cookies/",
+    "servings": "About 40 (2 in)",
+    "prep": "20 min",
+    "cook": "12-15 min",
+    "ingredients": [
+      "DOUGH",
+      "¾ cup unsalted butter, room temp",
+      "½ cup cream cheese, room temp",
+      "1½ cups sugar",
+      "1 large egg, room temp",
+      "2 tsp vanilla",
+      "1 tsp almond extract (optional)",
+      "3 cups flour",
+      "1 Tbsp cornstarch",
+      "1 tsp salt",
+      "½ tsp baking powder",
+      "BUTTERCREAM",
+      "1 cup unsalted butter, room temp",
+      "1 Tbsp vanilla",
+      "½ tsp salt",
+      "3½ cups powdered sugar",
+      "¼ cup heavy cream, room temp",
+      "Red, orange and brown gel colouring",
+      "DECORATION",
+      "80 candy eyes"
+    ],
+    "steps": [
+      "Beat butter and cream cheese smooth, add sugar, beat until lighter. Mix in egg and extracts.",
+      "Whisk dry ingredients, mix in on low until just combined.",
+      "Split in two, flatten, wrap, chill 1 hr.",
+      "Preheat to 350°F. Line 2 sheets.",
+      "Roll to ⅓ in, cut with a 2 in flower cutter, 1 in apart. Chill 15 min.",
+      "Bake 12-15 min on the top rack until just set. Cool.",
+      "Beat the buttercream, split in 3, tint orange, red and brown.",
+      "Pipe feathers, bodies, beaks, feet, wattles and wings. Press on candy eyes."
+    ],
+    "tags": [
+      "cookies",
+      "thanksgiving",
+      "buttercream",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-gingham-shortbread-cookies",
+    "title": "Gingham Shortbread Cookies",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/gingham-shortbread-cookies/",
+    "servings": "About 40",
+    "prep": "10 min",
+    "cook": "12-14 min",
+    "ingredients": [
+      "2 cups unsalted butter, room temp",
+      "4 cups flour",
+      "1 cup powdered sugar",
+      "1 tsp salt",
+      "Orange gel food colouring"
+    ],
+    "steps": [
+      "Mix butter, flour, powdered sugar and salt into a soft dough.",
+      "Colour about half light orange. Split the rest in two: leave one plain, colour one deep orange. Roll each to ¼ in, wrap, chill at least 1 hr.",
+      "Cut each sheet into ¼ in strips.",
+      "Stack strips in alternating colours about 7 wide and 7 high to make two logs. Press to bind and keep cold.",
+      "Slice ⅓ in thick. Preheat to 350°F and line sheets.",
+      "Bake 12-14 min, 2 in apart, rotating halfway, until edges just start to brown. Cool on the pan."
+    ],
+    "tags": [
+      "cookies",
+      "shortbread",
+      "fall",
+      "dessert"
+    ],
+    "notes": "Chill at least 1 hr or overnight.",
+    "rev": 1
+  },
+  {
+    "id": "cs-bat-cookies",
+    "title": "Bat Cookies",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/bat-cookies/",
+    "servings": "About 36 (2½ in)",
+    "prep": "30 min",
+    "cook": "13-15 min",
+    "ingredients": [
+      "COOKIES",
+      "¾ cup unsalted butter, room temp",
+      "½ cup cream cheese, room temp",
+      "1½ cups sugar",
+      "1 large egg, room temp",
+      "2 tsp vanilla",
+      "3 cups flour",
+      "1 Tbsp cornstarch",
+      "1 tsp salt",
+      "½ tsp baking powder",
+      "ROYAL ICING",
+      "3¾ cups powdered sugar (source card also says 3½)",
+      "3 Tbsp meringue powder",
+      "¼ cup + 1 Tbsp water, room temp",
+      "1 Tbsp vanilla",
+      "1 tsp almond extract (optional)",
+      "Extra water, 1 tsp at a time",
+      "Neon purple and black gel colouring",
+      "White nonpareils for eyes (optional)"
+    ],
+    "steps": [
+      "Cream butter and cream cheese, add sugar, mix in egg and vanilla.",
+      "Whisk dry ingredients, mix in on low until just combined.",
+      "Halve, flatten, wrap, chill 2 hr (30 min in the freezer).",
+      "Preheat to 350°F. Line 2 sheets. Roll to ⅓ in, cut bats, chill cut-outs 15 min.",
+      "Bake 13-15 min until set but not browned. Cool 15 min on pan, then on a rack.",
+      "Whip icing to stiff peaks, thin to a thick flood. Tint some black and most purple. Thin the remaining purple for filling.",
+      "Outline and fill with purple, firm about 30 min, pipe wing lines and black eyes and mouth.",
+      "Dry overnight (4 hr minimum)."
+    ],
+    "tags": [
+      "cookies",
+      "halloween",
+      "royal icing",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-skull-cookies",
+    "title": "Skull Cookies",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/skull-cookies/",
+    "servings": "About 36 (3 in)",
+    "prep": "30 min",
+    "cook": "14-16 min",
+    "ingredients": [
+      "COOKIES",
+      "¾ cup unsalted butter, room temp",
+      "½ cup cream cheese, room temp",
+      "1½ cups sugar",
+      "1 large egg, room temp",
+      "2 tsp almond extract (optional)",
+      "2 tsp vanilla",
+      "3 cups flour",
+      "1 Tbsp cornstarch",
+      "1 tsp salt",
+      "½ tsp baking powder",
+      "DECORATION (optional)",
+      "½ cup white sanding sugar",
+      "¼ cup powdered sugar"
+    ],
+    "steps": [
+      "Beat butter and cream cheese smooth, add sugar, beat until lighter. Mix in egg and extracts.",
+      "Whisk dry ingredients, mix in on low until just combined.",
+      "Split, wrap, flatten to ½ in. Chill 1 hr (30 min in the freezer).",
+      "Preheat to 350°F. Line 2 sheets.",
+      "Roll to ⅓ in on plastic wrap, cut skulls 1 in apart, press tops into sanding sugar if desired.",
+      "Chill cut-outs 15 min.",
+      "Bake 14-16 min until edges are set. Cool 15 min on pan, then on a rack. Re-chill and re-roll scraps."
+    ],
+    "tags": [
+      "cookies",
+      "halloween",
+      "sugar cookies",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-frankenstein-cookies",
+    "title": "Frankenstein Cookies",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/frankenstein-cookies/",
+    "servings": "16 cookies",
+    "prep": "20 min",
+    "cook": "15-17 min",
+    "ingredients": [
+      "SHORTBREAD",
+      "1 cup unsalted butter, softened",
+      "2 cups flour",
+      "½ cup powdered sugar",
+      "2 Tbsp matcha powder",
+      "½ tsp salt",
+      "Green gel colouring (optional)",
+      "DECORATION",
+      "½ cup dark chocolate, melted",
+      "Small eyeball sprinkles",
+      "White heart sprinkles"
+    ],
+    "steps": [
+      "Mix butter, flour, powdered sugar, matcha and salt into a soft dough. Add green gel if desired.",
+      "Flatten to about ⅓ in on plastic wrap, wrap, chill 1 hr.",
+      "Preheat to 350°F. Line 2 sheets.",
+      "Cut 16 rectangles (about 1½ x 2 in), at least 1 in apart.",
+      "Press 2 eyeball sprinkles into the lower third and a heart on each side.",
+      "Bake 15-17 min, rotating halfway. Cool fully on the pan.",
+      "Melt dark chocolate in 15 sec bursts. Pipe mouth, stitches and hair, then let set."
+    ],
+    "tags": [
+      "cookies",
+      "halloween",
+      "shortbread",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-funfetti-shortbread-cookies",
+    "title": "Funfetti Shortbread Cookies",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/funfetti-shortbread-cookies/",
+    "servings": "About 110 mini cookies",
+    "prep": "20 min",
+    "cook": "10-12 min",
+    "ingredients": [
+      "1 cup unsalted butter, softened",
+      "2 cups flour",
+      "½ cup powdered sugar",
+      "½ tsp salt",
+      "¼ cup rainbow nonpareils, divided"
+    ],
+    "steps": [
+      "Mix butter, flour, powdered sugar and salt into a soft dough.",
+      "Mix in 3 Tbsp sprinkles.",
+      "Roll between plastic wrap to a ½ in rectangle.",
+      "Press the remaining 1 Tbsp sprinkles onto the top.",
+      "Chill about 1 hr until firm.",
+      "Preheat to 350°F. Line 2 sheets.",
+      "Cut into about ¾ in squares, 1 in apart.",
+      "Bake 10-12 min, rotating halfway. Cool fully on the pan."
+    ],
+    "tags": [
+      "cookies",
+      "shortbread",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-mini-crinkle-cookies",
+    "title": "Mini Crinkle Cookies",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/mini-crinkle-cookies/",
+    "servings": "40 cookies",
+    "prep": "10 min",
+    "cook": "9-10 min",
+    "ingredients": [
+      "2 cups + 3 Tbsp flour",
+      "1½ tsp baking powder",
+      "½ tsp salt",
+      "½ cup sugar",
+      "1 Tbsp lemon or orange zest",
+      "½ cup unsalted butter, room temp",
+      "⅔ cup packed light brown sugar",
+      "2 large eggs, room temp",
+      "2 tsp vanilla",
+      "1 tsp lemon or orange extract (optional)",
+      "½ tsp gel colouring (yellow, pink, purple, green)",
+      "COATING",
+      "⅔ cup powdered sugar",
+      "⅔ cup sugar"
+    ],
+    "steps": [
+      "Preheat to 350°F. Line 3 sheets.",
+      "Whisk flour, baking powder and salt.",
+      "Rub zest into ½ cup sugar until fragrant.",
+      "Cream butter, brown sugar and zested sugar about 3 min.",
+      "Beat in eggs, vanilla and extract.",
+      "Mix in dry ingredients on low until just combined. Dough is thick and slightly sticky.",
+      "Divide into 4 portions (about 180 g each) and colour. Scoop 1 Tbsp balls and roll in the mixed powdered and granulated sugar.",
+      "Space 2 in apart, flatten slightly, bake 9-10 min. Cool 15 min on the pan."
+    ],
+    "tags": [
+      "cookies",
+      "easter",
+      "spring",
+      "dessert"
+    ],
+    "notes": "No chill needed.",
+    "rev": 1
+  },
+  {
+    "id": "cs-chick-cookies",
+    "title": "Chick Cookies",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/chick-cookies/",
+    "servings": "About 12",
+    "prep": "1 hr",
+    "cook": "15-17 min",
+    "ingredients": [
+      "½ cup unsalted butter, room temp",
+      "¼ cup cream cheese, room temp",
+      "1 cup sugar",
+      "1 Tbsp lemon zest",
+      "1 large egg yolk",
+      "1 tsp vanilla",
+      "2 cups flour",
+      "2 tsp cornstarch",
+      "½ tsp salt",
+      "¼ tsp baking powder",
+      "Yellow and orange gel colouring",
+      "Round black sprinkles (eyes)"
+    ],
+    "steps": [
+      "Beat butter and cream cheese smooth.",
+      "Rub zest into the sugar, beat into the butter mixture until lighter.",
+      "Mix in yolk, vanilla and yellow colouring.",
+      "Add flour, cornstarch, salt and baking powder on low until just combined.",
+      "Tint about 1 Tbsp dough orange. Preheat to 350°F and line a sheet.",
+      "Scoop 12 yellow balls, flatten, add orange feet and beaks, black eyes and yellow teardrop wings.",
+      "Chill shaped cookies 15 min (5 in the freezer).",
+      "Bake 15-17 min, rotating halfway. Cool on the pan."
+    ],
+    "tags": [
+      "cookies",
+      "easter",
+      "spring",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-sheep-cookies",
+    "title": "Sheep Cookies",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/sheep-cookies/",
+    "servings": "36 (2 in)",
+    "prep": "20 min",
+    "cook": "12-15 min",
+    "ingredients": [
+      "COOKIES",
+      "¾ cup unsalted butter, softened",
+      "½ cup cream cheese, softened",
+      "1½ cups sugar",
+      "1 large egg, room temp",
+      "2 tsp vanilla",
+      "1 tsp almond extract (optional)",
+      "3 cups flour",
+      "1 Tbsp cornstarch",
+      "1 tsp salt",
+      "½ tsp baking powder",
+      "BUTTERCREAM",
+      "1 cup unsalted butter, softened",
+      "2 tsp vanilla",
+      "1 tsp almond extract",
+      "½ tsp salt",
+      "3½ cups powdered sugar",
+      "¼ cup heavy cream",
+      "Brown gel colouring",
+      "DECORATION",
+      "Black sprinkles (eyes)",
+      "Pink heart sprinkles (noses)"
+    ],
+    "steps": [
+      "Cream butter, cream cheese and sugar until light. Beat in egg and extracts.",
+      "Whisk dry ingredients, mix in on low until just combined.",
+      "Divide, wrap, chill 2 hr (30 min in the freezer).",
+      "Preheat to 350°F. Line 2 sheets.",
+      "Roll to ⅓ in, cut 2 in rounds, chill cut-outs 15 min.",
+      "Bake 12-15 min on the middle rack until just set. Cool.",
+      "Make buttercream. Tint 1½ cups brown, leave the rest white.",
+      "Pipe white swirls over each cookie, then brown ears and face. Add a heart nose and two black eyes."
+    ],
+    "tags": [
+      "cookies",
+      "easter",
+      "spring",
+      "buttercream",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
   }
 ]
