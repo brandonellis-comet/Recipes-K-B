@@ -17110,5 +17110,601 @@
     ],
     "notes": "",
     "rev": 1
+  },
+  {
+    "id": "cs-swiss-meringue-buttercream-frosting",
+    "title": "Swiss Meringue Buttercream",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/swiss-meringue-buttercream-frosting/",
+    "servings": "About 7 cups",
+    "prep": "10 min",
+    "cook": "Double boiler",
+    "ingredients": [
+      "MERINGUE",
+      "8 large egg whites, room temp",
+      "2½ cups granulated sugar",
+      "BUTTER",
+      "2 cups (1 lb) unsalted butter, room temp",
+      "FLAVOUR",
+      "2 tsp vanilla",
+      "½ tsp salt",
+      "Gel colouring (optional)"
+    ],
+    "steps": [
+      "Clean bowl and tools, grease-free.",
+      "Simmer 1 in water, set metal bowl over it.",
+      "Whisk whites and sugar to 160°F, sugar dissolved.",
+      "Off heat, dry bowl base, whip medium-high ~10 min to stiff glossy.",
+      "Cool bowl to room temp.",
+      "Beat in butter one stick at a time on medium.",
+      "Add vanilla and salt, switch to paddle, mix on low a few min."
+    ],
+    "tags": [
+      "frosting",
+      "swiss meringue",
+      "buttercream",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-the-best-american-buttercream-recipe",
+    "title": "American Buttercream",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/the-best-american-buttercream-recipe/",
+    "servings": "About 6 cups",
+    "prep": "10 min",
+    "cook": "No bake",
+    "ingredients": [
+      "2 cups (4 sticks) unsalted butter, room temp",
+      "1 Tbsp vanilla",
+      "½ tsp salt",
+      "7 cups powdered sugar",
+      "3 Tbsp heavy cream, room temp"
+    ],
+    "steps": [
+      "Beat butter medium ~30 sec until smooth.",
+      "Mix in vanilla and salt on low.",
+      "Add sugar slowly on lowest speed, cream partway.",
+      "Mix on low to desired consistency, scrape bowl.",
+      "Thin with cream, thicken with sugar.",
+      "Add gel colour on low if wanted.",
+      "Hand-stir 1-2 min to remove air bubbles."
+    ],
+    "tags": [
+      "frosting",
+      "buttercream",
+      "american",
+      "basic",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-the-best-cream-cheese-frosting",
+    "title": "Cream Cheese Frosting",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/the-best-cream-cheese-frosting/",
+    "servings": "About 6 cups",
+    "prep": "10 min",
+    "cook": "No bake",
+    "ingredients": [
+      "1½ cups (3 sticks) unsalted butter, room temp",
+      "½ cup (4 oz) full-fat cream cheese, room temp",
+      "1 Tbsp vanilla",
+      "1 tsp salt",
+      "7 cups powdered sugar",
+      "2 Tbsp heavy cream, room temp"
+    ],
+    "steps": [
+      "Beat butter and cream cheese smooth.",
+      "Add vanilla and salt on low.",
+      "Add sugar gradually, cream halfway.",
+      "Mix on lowest ~1 min until smooth.",
+      "Too stiff: cream 1 Tbsp at a time. Too loose: sugar ¼ cup at a time.",
+      "Cover with plastic to prevent a crust."
+    ],
+    "tags": [
+      "frosting",
+      "cream cheese",
+      "basic",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-chocolate-buttercream-frosting",
+    "title": "Chocolate American Buttercream",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/chocolate-buttercream-frosting/",
+    "servings": "About 6 cups (3-layer 7-8 in cake or 36 cupcakes)",
+    "prep": "10 min",
+    "cook": "No bake",
+    "ingredients": [
+      "2 cups (4 sticks) unsalted butter, room temp",
+      "1 cup unsweetened cocoa, sifted",
+      "½ tsp salt",
+      "5 cups powdered sugar",
+      "½ cup heavy cream, room temp",
+      "1⅓ cups dark chocolate chips, melted and cooled"
+    ],
+    "steps": [
+      "Beat butter with paddle 30 sec.",
+      "Mix in cocoa and salt on low.",
+      "Add sugar slowly, half the cream partway.",
+      "Mix in cooled melted chocolate.",
+      "Beat low until combined.",
+      "Thick: 1 Tbsp cream. Thin: ¼ cup sugar.",
+      "Hand-stir smooth."
+    ],
+    "tags": [
+      "frosting",
+      "buttercream",
+      "chocolate",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-the-best-peanut-butter-buttercream",
+    "title": "Peanut Butter Buttercream",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/the-best-peanut-butter-buttercream/",
+    "servings": "About 7 cups",
+    "prep": "10 min",
+    "cook": "No bake",
+    "ingredients": [
+      "1½ cups (3 sticks) unsalted butter, room temp",
+      "1 cup creamy peanut butter",
+      "1 tsp vanilla",
+      "½ tsp salt",
+      "7 cups powdered sugar",
+      "⅓ cup heavy cream, room temp"
+    ],
+    "steps": [
+      "Beat butter and peanut butter medium ~30 sec.",
+      "Mix in vanilla and salt on low.",
+      "Add sugar and cream gradually, scrape bowl.",
+      "Thick: cream 1 Tbsp. Thin: sugar ¼ cup.",
+      "Add gel colour if wanted, beat low.",
+      "Cover with plastic."
+    ],
+    "tags": [
+      "frosting",
+      "buttercream",
+      "peanut butter",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-nutella-buttercream",
+    "title": "Nutella Buttercream",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/nutella-buttercream/",
+    "servings": "About 7 cups (3 dozen cupcakes or 8 in cake)",
+    "prep": "10 min",
+    "cook": "No bake",
+    "ingredients": [
+      "2 cups (4 sticks) unsalted butter, room temp",
+      "1 cup Nutella",
+      "2 tsp vanilla",
+      "½ tsp salt",
+      "6 cups powdered sugar",
+      "½ cup unsweetened cocoa, sifted",
+      "⅓ cup heavy cream, room temp"
+    ],
+    "steps": [
+      "Beat butter medium-high until smooth and pale.",
+      "On low mix in Nutella, vanilla, salt.",
+      "Slowly add sugar, then cocoa, scrape bowl.",
+      "Add cream partway through the sugar.",
+      "Beat low to consistency.",
+      "Stiff: cream 1 Tbsp. Thin: sugar ¼ cup.",
+      "Hand-stir smooth."
+    ],
+    "tags": [
+      "frosting",
+      "buttercream",
+      "nutella",
+      "chocolate",
+      "hazelnut",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-matcha-buttercream",
+    "title": "Matcha Buttercream",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/matcha-buttercream/",
+    "servings": "About 7 cups",
+    "prep": "10 min",
+    "cook": "No bake",
+    "ingredients": [
+      "½ cup pasteurized egg whites (carton), room temp (120 g)",
+      "3½ cups powdered sugar (440 g)",
+      "1½ cups unsalted butter, room temp (339 g)",
+      "1 Tbsp vanilla",
+      "2 Tbsp matcha, sifted (12 g)",
+      "½ tsp salt"
+    ],
+    "steps": [
+      "Mix egg whites and sugar on low.",
+      "Whisk medium-high ~5 min to stiff peaks.",
+      "Switch to paddle.",
+      "Add butter in small chunks on low, then beat medium ~5 min until fluffy.",
+      "Add vanilla, matcha, salt, scrape bowl.",
+      "Finish by hand until silky."
+    ],
+    "tags": [
+      "frosting",
+      "buttercream",
+      "matcha",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-vanilla-bean-buttercream",
+    "title": "Vanilla Bean Buttercream",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/vanilla-bean-buttercream/",
+    "servings": "About 6 cups",
+    "prep": "10 min",
+    "cook": "No bake",
+    "ingredients": [
+      "2 cups (1 lb) unsalted butter, room temp",
+      "1 Tbsp vanilla bean paste",
+      "½ tsp salt",
+      "7 cups powdered sugar",
+      "3 Tbsp heavy cream, room temp"
+    ],
+    "steps": [
+      "Beat butter medium 30 sec.",
+      "Mix in paste and salt on low.",
+      "Add sugar slowly on lowest, cream halfway.",
+      "Mix low until smooth.",
+      "Thick: cream 1 Tbsp. Thin: sugar ¼ cup.",
+      "Colour with gel on low if wanted.",
+      "Paddle for cakes, whisk for lighter cupcake frosting."
+    ],
+    "tags": [
+      "frosting",
+      "buttercream",
+      "vanilla bean",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-oreo-cream-cheese-frosting",
+    "title": "Oreo Cream Cheese Frosting",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/oreo-cream-cheese-frosting/",
+    "servings": "About 7 cups (3 dozen cupcakes or 8 in cake)",
+    "prep": "10 min",
+    "cook": "No bake",
+    "ingredients": [
+      "1½ cups (3 sticks) unsalted butter, room temp",
+      "½ cup (4 oz) cream cheese, room temp",
+      "1 Tbsp vanilla",
+      "½ tsp salt",
+      "7 cups powdered sugar",
+      "3 Tbsp heavy cream",
+      "½ cup finely processed Oreo crumbs"
+    ],
+    "steps": [
+      "Paddle-beat butter and cream cheese medium until smooth.",
+      "Mix in vanilla and salt on low.",
+      "Add sugar slowly on very low, cream partway.",
+      "Stiff: cream 1 Tbsp. Loose: sugar ¼ cup.",
+      "Fold in crumbs on low just until even (overmixing turns it grey).",
+      "Cover surface with plastic."
+    ],
+    "tags": [
+      "frosting",
+      "cream cheese",
+      "oreo",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-gingerbread-buttercream",
+    "title": "Gingerbread Buttercream",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/gingerbread-buttercream/",
+    "servings": "About 6 cups",
+    "prep": "10 min",
+    "cook": "No bake",
+    "ingredients": [
+      "2 cups (1 lb) unsalted butter, room temp",
+      "2 tsp vanilla",
+      "½ tsp salt",
+      "2 Tbsp molasses",
+      "1 Tbsp cinnamon",
+      "1½ tsp ground ginger",
+      "1½ tsp nutmeg",
+      "7 cups powdered sugar",
+      "¼ cup heavy cream, room temp"
+    ],
+    "steps": [
+      "Beat butter low ~30 sec.",
+      "Add vanilla, salt, molasses, spices on low.",
+      "Mix in sugar gradually, cream partway.",
+      "Scrape bowl, mix low to consistency.",
+      "Beat lowest 1-2 min.",
+      "Stir by hand.",
+      "Cover or bag until needed."
+    ],
+    "tags": [
+      "frosting",
+      "buttercream",
+      "gingerbread",
+      "spice",
+      "christmas",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-chocolate-italian-meringue-buttercream",
+    "title": "Chocolate Italian Meringue Buttercream",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/chocolate-italian-meringue-buttercream/",
+    "servings": "About 5 cups (3 dozen cupcakes or 6 in cake)",
+    "prep": "10 min",
+    "cook": "Sugar syrup to 240°F",
+    "ingredients": [
+      "¾ cup milk or dark chocolate, finely chopped",
+      "4 large egg whites, room temp",
+      "¼ tsp cream of tartar",
+      "1⅓ cups granulated sugar, divided (⅓ cup + 1 cup)",
+      "⅓ cup water",
+      "2 cups (4 sticks) unsalted butter, room temp, in 1 in pieces",
+      "1 Tbsp vanilla",
+      "1 tsp instant espresso (optional)",
+      "1 tsp salt"
+    ],
+    "steps": [
+      "Melt chocolate in 15 sec microwave bursts, stir, cool.",
+      "Wipe bowl and whisk with lemon juice or vinegar.",
+      "Whip whites with cream of tartar, add ⅓ cup sugar, soft peaks.",
+      "Boil 1 cup sugar with the water to 240°F.",
+      "Pour syrup down the bowl side with mixer running, whip stiff, cool bowl to room temp.",
+      "Paddle in butter 1 Tbsp at a time; if curdled keep mixing.",
+      "Mix in vanilla, espresso, salt on low.",
+      "Add cooled fluid chocolate, mix medium."
+    ],
+    "tags": [
+      "frosting",
+      "italian meringue",
+      "buttercream",
+      "chocolate",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-chocolate-orange-buttercream",
+    "title": "Chocolate Orange Buttercream",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/chocolate-orange-buttercream/",
+    "servings": "About 5 cups",
+    "prep": "10 min",
+    "cook": "No bake",
+    "ingredients": [
+      "1½ cups (3 sticks) unsalted butter, softened",
+      "1½ tsp orange emulsion or extract",
+      "2 Tbsp orange zest (1 large orange)",
+      "½ tsp salt",
+      "3 cups powdered sugar",
+      "1 cup dark or Dutch-process cocoa",
+      "½ cup heavy cream, room temp",
+      "2 cups milk or dark chocolate, melted and cooled"
+    ],
+    "steps": [
+      "Beat butter medium 30 sec.",
+      "On low mix in orange emulsion, zest, salt.",
+      "Slowly add sugar and cocoa, cream partway.",
+      "Add cooled melted chocolate, mix low.",
+      "Thick: cream 1 Tbsp. Thin: sugar ¼ cup.",
+      "Hand-stir very smooth.",
+      "Cover with plastic."
+    ],
+    "tags": [
+      "frosting",
+      "buttercream",
+      "chocolate",
+      "orange",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-mascarpone-cream",
+    "title": "Mascarpone Cream",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/mascarpone-cream/",
+    "servings": "About 6 cups",
+    "prep": "10 min",
+    "cook": "No bake",
+    "ingredients": [
+      "1 cup (8 oz) cold mascarpone, drained",
+      "1 cup powdered sugar",
+      "1 tsp vanilla",
+      "2½ cups cold heavy cream"
+    ],
+    "steps": [
+      "Freezer-chill bowl and whisk 30 min.",
+      "Beat mascarpone medium-low smooth.",
+      "Add sugar on low, then medium-high ~1 min.",
+      "Add vanilla, pour in cream in about 4 additions on medium-high.",
+      "Watch closely, it thickens soon after the cream is in.",
+      "Whisk test, beat 15-30 sec bursts if no peak."
+    ],
+    "tags": [
+      "frosting",
+      "cream",
+      "mascarpone",
+      "whipped",
+      "filling",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-lavender-buttercream",
+    "title": "Honey Lavender Swiss Meringue Buttercream",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/lavender-buttercream/",
+    "servings": "6 cups",
+    "prep": "10 min",
+    "cook": "Double boiler",
+    "ingredients": [
+      "LAVENDER MILK",
+      "⅓ cup whole milk",
+      "1 Tbsp dried culinary lavender",
+      "FROSTING",
+      "7 large egg whites, room temp",
+      "2 cups granulated sugar",
+      "2 cups unsalted butter, room temp",
+      "¼ cup lavender milk, cooled",
+      "2 Tbsp honey",
+      "2 tsp vanilla",
+      "½ tsp salt",
+      "Purple gel colouring (optional)"
+    ],
+    "steps": [
+      "Heat milk to a simmer, steep lavender 15 min off heat, strain, cool.",
+      "Bowl must be grease-free.",
+      "Whisk whites and sugar over simmering water to 160°F (~3 min).",
+      "Whip in a stand mixer medium-high ~10 min to stiff glossy, cool if warm.",
+      "Add butter a stick at a time on medium.",
+      "Paddle in lavender milk, honey, vanilla, salt, colour.",
+      "Mix low a few min until smooth."
+    ],
+    "tags": [
+      "frosting",
+      "swiss meringue",
+      "buttercream",
+      "lavender",
+      "honey",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-whipped-cream-frosting-with-cream-cheese",
+    "title": "Whipped Cream Cheese Frosting",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/whipped-cream-frosting-with-cream-cheese/",
+    "servings": "About 6 cups (2-3 dozen cupcakes or a 6 in cake)",
+    "prep": "10 min",
+    "cook": "No bake",
+    "ingredients": [
+      "1 cup (8 oz) cold cream cheese block",
+      "1 cup powdered sugar",
+      "1 tsp vanilla",
+      "2½ cups cold heavy cream"
+    ],
+    "steps": [
+      "Chill bowl and whisk in freezer 30 min.",
+      "Beat cold cream cheese medium-low smooth.",
+      "Add sugar on low, beat medium-high ~1 min.",
+      "Add vanilla.",
+      "Stream in cold cream in batches on medium-high.",
+      "It thickens within ~30 sec of the cream going in. Whisk test, 30 sec bursts if needed.",
+      "Frost right away or keep chilled."
+    ],
+    "tags": [
+      "frosting",
+      "cream cheese",
+      "whipped",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-chocolate-russian-buttercream",
+    "title": "Chocolate Russian Buttercream",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/chocolate-russian-buttercream/",
+    "servings": "About 3 cups (~24 cupcakes)",
+    "prep": "10 min",
+    "cook": "No bake",
+    "ingredients": [
+      "1 cup (2 sticks) unsalted butter, room temp",
+      "1 cup unsweetened cocoa, sifted",
+      "1 can (14 oz) sweetened condensed milk",
+      "1 tsp vanilla (optional)",
+      "¼ tsp salt (optional)"
+    ],
+    "steps": [
+      "Whip butter with whisk medium-high 5-7 min until pale.",
+      "On lowest mix in vanilla, salt, cocoa.",
+      "Add condensed milk in 3-4 portions on medium.",
+      "Scrape bowl throughout, milk pools.",
+      "Keeps a week refrigerated, re-whip after warming."
+    ],
+    "tags": [
+      "frosting",
+      "buttercream",
+      "russian",
+      "chocolate",
+      "condensed milk",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-white-chocolate-frosting-recipe",
+    "title": "White Chocolate Frosting",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/white-chocolate-frosting-recipe/",
+    "servings": "About 7 cups (3 dozen cupcakes or 8 in cake)",
+    "prep": "10 min",
+    "cook": "No bake",
+    "ingredients": [
+      "¼ cup heavy cream",
+      "1 cup white chocolate chips",
+      "2 cups (4 sticks) unsalted butter, softened",
+      "1 Tbsp vanilla",
+      "½ tsp salt",
+      "7 cups powdered sugar"
+    ],
+    "steps": [
+      "Microwave cream and chips 1 min, rest 1 min, stir smooth (10 sec bursts if lumpy).",
+      "Cool ~10 min.",
+      "Beat butter low 30 sec, add vanilla, salt.",
+      "Add cooled chocolate on low.",
+      "Add sugar gradually, scrape bowl.",
+      "Thick: cream 1 Tbsp. Thin: sugar ¼ cup. Finish by hand."
+    ],
+    "tags": [
+      "frosting",
+      "buttercream",
+      "white chocolate",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
   }
 ]
