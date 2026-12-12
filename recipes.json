@@ -16945,5 +16945,170 @@
     ],
     "notes": "",
     "rev": 1
+  },
+  {
+    "id": "cs-orange-curd",
+    "title": "Orange Curd",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/orange-curd/",
+    "servings": "About 1¼ cups",
+    "prep": "10 min + 20 min cook + 1 hr chill",
+    "cook": "Stovetop",
+    "ingredients": [
+      "⅔ cup granulated sugar",
+      "3 Tbsp orange zest (2 large oranges)",
+      "6 large egg yolks",
+      "½ cup fresh orange juice",
+      "½ tsp salt",
+      "½ cup (1 stick) cold unsalted butter, in 1 Tbsp pieces"
+    ],
+    "steps": [
+      "Rub zest into sugar in a ceramic saucepan.",
+      "Whisk in yolks, then juice and salt.",
+      "Cook on medium-low, stirring constantly, 20-25 min until it coats a spoon.",
+      "Off heat, whisk in cold butter.",
+      "Strain through a fine sieve.",
+      "Chill with plastic pressed on the surface."
+    ],
+    "tags": [
+      "curd",
+      "orange",
+      "filling",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-how-to-make-white-buttercream",
+    "title": "White Buttercream",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/how-to-make-white-buttercream/",
+    "servings": "About 6 cups",
+    "prep": "5 min",
+    "cook": "No bake",
+    "ingredients": [
+      "2 cups (1 lb) unsalted butter, room temp",
+      "1 Tbsp vanilla",
+      "½ tsp salt",
+      "7 cups (2 lb) powdered sugar",
+      "3 Tbsp heavy cream, room temp"
+    ],
+    "steps": [
+      "Beat butter with paddle on medium-high ~2 min until pale.",
+      "Mix in vanilla and salt on low.",
+      "Add sugar gradually on lowest speed, cream halfway.",
+      "Mix smooth. Thick: add cream 1 Tbsp at a time. Thin: add ¼ cup sugar.",
+      "If not white enough, add a tiny drop of purple gel or ½ tsp white gel."
+    ],
+    "tags": [
+      "frosting",
+      "buttercream",
+      "american",
+      "basic",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-chocolate-ganache-drip-recipe",
+    "title": "Chocolate Ganache Drip",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/chocolate-ganache-drip-recipe/",
+    "servings": "About ¾ cup (two 8 in cakes)",
+    "prep": "10 min",
+    "cook": "No bake",
+    "ingredients": [
+      "½ cup (85 g) milk chocolate chips",
+      "⅓ cup (80 ml) heavy cream, room temp"
+    ],
+    "steps": [
+      "Put chips in a heatproof bowl.",
+      "Heat cream until it steams and just bubbles (~45 sec microwave).",
+      "Pour over chips, cover, wait 1-2 min.",
+      "Stir smooth, cool ~10 min until slightly warm.",
+      "Test a drip on the cake back: reheat 5-10 sec if thick, cool longer if thin.",
+      "Drip onto chilled cake, chill or freeze to set."
+    ],
+    "tags": [
+      "ganache",
+      "chocolate",
+      "drip",
+      "decorating",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-how-to-make-vanilla-bean-paste",
+    "title": "Homemade Vanilla Bean Paste",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/how-to-make-vanilla-bean-paste/",
+    "servings": "About 2½ cups (20 oz)",
+    "prep": "5 min",
+    "cook": "None",
+    "ingredients": [
+      "2 oz vanilla beans (about 23 pods, 60 g)",
+      "1 cup (200 g) sugar",
+      "¾ cup (180 g) 80-proof vodka, rum or bourbon",
+      "⅓ cup (80 g) water",
+      "2 Tbsp (40 g) light corn syrup",
+      "¼ tsp xanthan gum (optional)"
+    ],
+    "steps": [
+      "Set out airtight glass jars.",
+      "Cut pods in thirds, add to a high-powered blender.",
+      "Add water, sugar, alcohol, corn syrup, not the xanthan gum.",
+      "Blend low then high 2+ min until bits are seed-sized.",
+      "On medium-low, add xanthan gum, blend 15-30 sec.",
+      "Cool (it thickens), pour into jars.",
+      "Store cool and dark, not refrigerated. Better after ageing."
+    ],
+    "tags": [
+      "homemade",
+      "vanilla",
+      "pantry",
+      "basic",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-homemade-sprinkles",
+    "title": "Homemade Sprinkles",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/homemade-sprinkles/",
+    "servings": "About 2 cups",
+    "prep": "15 min + 8+ hr dry",
+    "cook": "No oven",
+    "ingredients": [
+      "3 cups powdered sugar, divided (2 cups then 1 cup)",
+      "3 Tbsp water",
+      "1½ Tbsp light corn syrup",
+      "1 Tbsp vanilla (optional)",
+      "¼ tsp salt",
+      "Gel food colouring"
+    ],
+    "steps": [
+      "Whisk 2 cups sugar with water, corn syrup, vanilla, salt smooth.",
+      "Add the last cup until thick but pipeable (water by the tsp if stiff).",
+      "Divide into bowls, tint each.",
+      "Fill piping bags, snip a small opening.",
+      "Pipe lines onto parchment.",
+      "Dry at least 8 hr or overnight.",
+      "Cut into small pieces, lift off.",
+      "Store airtight in the dark."
+    ],
+    "tags": [
+      "sprinkles",
+      "homemade",
+      "decorating",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
   }
 ]
