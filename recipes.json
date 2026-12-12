@@ -17706,5 +17706,521 @@
     ],
     "notes": "",
     "rev": 1
+  },
+  {
+    "id": "cs-vegan-buttercream",
+    "title": "Vegan Buttercream",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/vegan-buttercream/",
+    "servings": "About 3 cups (2 dozen cupcakes)",
+    "prep": "10 min",
+    "cook": "No bake",
+    "ingredients": [
+      "1 cup vegan butter, softened",
+      "1 Tbsp vanilla",
+      "1 tsp almond, coconut or lemon extract (optional)",
+      "3 cups powdered sugar (check it is vegan)",
+      "1 Tbsp dairy-free milk"
+    ],
+    "steps": [
+      "Beat vegan butter medium 30 sec.",
+      "On low mix in vanilla and extract.",
+      "Slowly add sugar and milk on low.",
+      "Mix low a couple of min.",
+      "Thick: milk 1 tsp at a time. Thin: sugar ¼ cup at a time."
+    ],
+    "tags": [
+      "frosting",
+      "buttercream",
+      "vegan",
+      "dairy free",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-raspberry-frosting",
+    "title": "Raspberry Frosting",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/raspberry-frosting/",
+    "servings": "About 6 cups (2-3 dozen cupcakes or 8 in cake)",
+    "prep": "10 min",
+    "cook": "No bake",
+    "ingredients": [
+      "BASE",
+      "2 cups (1 lb) unsalted butter, room temp",
+      "7 cups powdered sugar",
+      "⅔ cup heavy cream or milk",
+      "FLAVOUR",
+      "½ cup freeze-dried raspberry powder",
+      "½ tsp vanilla",
+      "½ tsp salt",
+      "FINISH (optional)",
+      "1 Tbsp lemon juice"
+    ],
+    "steps": [
+      "Beat butter medium 30 sec.",
+      "Add vanilla and salt on low.",
+      "Add sugar a cup at a time alternating with cream.",
+      "Mix in raspberry powder and lemon juice on low.",
+      "Mix low until smooth."
+    ],
+    "tags": [
+      "frosting",
+      "buttercream",
+      "raspberry",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-raspberry-cake-filling",
+    "title": "Raspberry Cake Filling",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/raspberry-cake-filling/",
+    "servings": "About 1½ cups (one 8 in, 3-layer cake)",
+    "prep": "10 min + 10 min cook + 1 hr chill",
+    "cook": "Stovetop",
+    "ingredients": [
+      "FILLING",
+      "4 cups raspberries, fresh or frozen",
+      "¾ cup granulated sugar",
+      "1 Tbsp lemon juice",
+      "2 tsp lemon zest",
+      "¼ cup water",
+      "SLURRY",
+      "3 Tbsp cornstarch",
+      "3 Tbsp water"
+    ],
+    "steps": [
+      "Boil raspberries, sugar, juice, zest, ¼ cup water, then simmer 10-15 min uncovered.",
+      "Press through a strainer to remove seeds (discard ~½ cup pulp).",
+      "Stir cornstarch into 3 Tbsp water, stir into strained filling.",
+      "Return to a rinsed pot, boil stirring constantly.",
+      "Cook 1-3 min on medium-low until clear and thick.",
+      "Cool covered, refrigerate 1 hr+ (overnight best)."
+    ],
+    "tags": [
+      "filling",
+      "raspberry",
+      "cake filling",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-baileys-frosting",
+    "title": "Baileys Frosting",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/baileys-frosting/",
+    "servings": "About 6 cups (3-layer 7-8 in cake or 3 dozen cupcakes)",
+    "prep": "5 min",
+    "cook": "No bake",
+    "ingredients": [
+      "2 cups (1 lb) unsalted butter, room temp",
+      "1 Tbsp vanilla",
+      "½ tsp salt",
+      "7 cups powdered sugar",
+      "¼ cup Baileys Irish Cream"
+    ],
+    "steps": [
+      "Beat butter medium 30 sec.",
+      "Mix in vanilla and salt on low.",
+      "Add sugar slowly on lowest, Baileys halfway.",
+      "Mix low, scrape bowl.",
+      "Thick: Baileys 1 Tbsp. Thin: sugar ¼ cup.",
+      "Colour with gel if wanted.",
+      "Hand-stir 1-2 min to remove bubbles."
+    ],
+    "tags": [
+      "frosting",
+      "buttercream",
+      "baileys",
+      "alcohol",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-strawberry-buttercream",
+    "title": "Strawberry Buttercream",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/strawberry-buttercream/",
+    "servings": "About 6 cups (3 dozen cupcakes or 8 in cake)",
+    "prep": "10 min",
+    "cook": "No bake",
+    "ingredients": [
+      "2 cups (1 lb) unsalted butter, room temp",
+      "½ cup freeze-dried strawberry powder",
+      "1 tsp vanilla",
+      "½ tsp salt",
+      "7 cups powdered sugar",
+      "¾ cup heavy cream, room temp",
+      "2 Tbsp lemon juice"
+    ],
+    "steps": [
+      "Beat butter with paddle medium 30 sec.",
+      "On low mix in strawberry powder, vanilla, salt.",
+      "Add sugar slowly, cream and lemon juice halfway.",
+      "Beat low until combined.",
+      "Thick: cream 1 Tbsp. Thin: sugar ¼ cup."
+    ],
+    "tags": [
+      "frosting",
+      "buttercream",
+      "strawberry",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-russian-buttercream",
+    "title": "Russian Buttercream",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/russian-buttercream/",
+    "servings": "About 3 cups",
+    "prep": "10 min",
+    "cook": "No bake",
+    "ingredients": [
+      "1 cup (2 sticks) unsalted butter, room temp",
+      "1 tsp vanilla",
+      "¼ tsp salt",
+      "14 oz can sweetened condensed milk",
+      "Powdered sugar, ½ cup at a time (optional)"
+    ],
+    "steps": [
+      "Whip butter with whisk medium-high 5-7 min until pale.",
+      "Mix in vanilla and salt on low.",
+      "Add condensed milk in four portions on medium.",
+      "Scrape bowl often, milk pools.",
+      "If loose or soft, add sugar ½ cup at a time."
+    ],
+    "tags": [
+      "frosting",
+      "buttercream",
+      "russian",
+      "condensed milk",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-cheesecake-cake-filling",
+    "title": "Cheesecake Cake Filling",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/cheesecake-cake-filling/",
+    "servings": "About 3 cups (two thick 8 in layers)",
+    "prep": "5 min",
+    "cook": "No bake",
+    "ingredients": [
+      "16 oz (2 blocks) full-fat cream cheese, room temp",
+      "⅔ cup (7 oz) sweetened condensed milk",
+      "1 Tbsp lemon juice",
+      "1 tsp vanilla"
+    ],
+    "steps": [
+      "Bring cream cheese to room temp.",
+      "Beat medium-high ~1 min until smooth.",
+      "Slowly add condensed milk on medium.",
+      "Scrape bowl, mix in lemon juice and vanilla.",
+      "Cover with plastic on the surface, refrigerate.",
+      "To fill, pipe a stiff buttercream ring on each layer, spoon filling inside. Keeps 5 days."
+    ],
+    "tags": [
+      "filling",
+      "cheesecake",
+      "cream cheese",
+      "cake filling",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-oreo-frosting",
+    "title": "Oreo Buttercream",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/oreo-frosting/",
+    "servings": "About 7 cups",
+    "prep": "15 min",
+    "cook": "No bake",
+    "ingredients": [
+      "2 cups unsalted butter, room temp",
+      "2 tsp vanilla",
+      "½ tsp salt",
+      "7 cups powdered sugar",
+      "¼ cup heavy cream, room temp",
+      "1 cup crushed Oreos (about 12, with filling)"
+    ],
+    "steps": [
+      "Pulverize Oreos in a food processor.",
+      "Beat butter medium 30 sec, mix in vanilla and salt.",
+      "Add sugar slowly on low (cover mixer with a towel), cream halfway.",
+      "Mix in crushed Oreos on low.",
+      "Stiff: cream 1 Tbsp. Loose: sugar ¼ cup."
+    ],
+    "tags": [
+      "frosting",
+      "buttercream",
+      "oreo",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-salted-caramel-frosting",
+    "title": "Salted Caramel Frosting",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/salted-caramel-frosting/",
+    "servings": "About 7 cups (7-8 in cake or 24-36 cupcakes)",
+    "prep": "15 min + 5 min cook",
+    "cook": "Stovetop",
+    "ingredients": [
+      "CARAMEL SAUCE",
+      "½ cup granulated sugar",
+      "3 Tbsp unsalted butter, room temp",
+      "2 Tbsp heavy cream, room temp",
+      "¼ tsp salt",
+      "FROSTING",
+      "2 cups unsalted butter, room temp",
+      "7 cups powdered sugar",
+      "1 tsp vanilla",
+      "1 tsp salt",
+      "⅓ cup caramel sauce"
+    ],
+    "steps": [
+      "Melt sugar in small portions to amber.",
+      "Off heat stir in butter gradually, then cream and salt. Cool to room temp.",
+      "Beat butter smooth, mix in vanilla and salt.",
+      "Add sugar gradually, ⅓ cup caramel halfway.",
+      "Beat low until smooth.",
+      "Cream if stiff, sugar if thin, soft butter if broken.",
+      "Hand-stir 1-2 min."
+    ],
+    "tags": [
+      "frosting",
+      "buttercream",
+      "caramel",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-easy-chocolate-buttercream-recipe",
+    "title": "Chocolate Buttercream",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/easy-chocolate-buttercream-recipe/",
+    "servings": "About 6 cups (3-layer 7-8 in cake or 3 dozen cupcakes)",
+    "prep": "10 min",
+    "cook": "No bake",
+    "ingredients": [
+      "2 cups (4 sticks) unsalted butter, room temp",
+      "1 cup unsweetened cocoa, sifted",
+      "½ tsp salt",
+      "5 cups powdered sugar",
+      "½ cup heavy cream, room temp",
+      "1⅓ cups dark chocolate chips, melted and cooled"
+    ],
+    "steps": [
+      "Beat butter with paddle until smooth.",
+      "Add cocoa and salt on low.",
+      "Add sugar slowly, cream partway.",
+      "Mix in melted chocolate cooled ~10 min but still liquid.",
+      "Beat low. More cream if thick, ~¼ cup sugar if thin.",
+      "Finish by hand."
+    ],
+    "tags": [
+      "frosting",
+      "buttercream",
+      "chocolate",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-dark-chocolate-ganache-cake-filling",
+    "title": "Dark Chocolate Ganache Filling",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/dark-chocolate-ganache-cake-filling/",
+    "servings": "2½ cups",
+    "prep": "3 min + 1 hr cool",
+    "cook": "No bake",
+    "ingredients": [
+      "1 cup (240 g) heavy cream",
+      "1⅓ cups (240 g) dark chocolate chips (60-65%)",
+      "¼ cup (60 g) unsalted butter, room temp",
+      "2 Tbsp light corn syrup (optional)",
+      "¼ tsp salt"
+    ],
+    "steps": [
+      "Microwave cream ~45 sec until it just bubbles.",
+      "Pour over chips, submerge, rest 1 min.",
+      "Stir slowly smooth (10 sec more heat if lumpy).",
+      "Stir in butter, syrup, salt.",
+      "Cover surface with plastic, cool to room temp (~1 hr)."
+    ],
+    "tags": [
+      "ganache",
+      "chocolate",
+      "filling",
+      "cake filling",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-the-best-edible-cookie-dough-recipe",
+    "title": "Edible Cookie Dough Cake Filling",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/the-best-edible-cookie-dough-recipe/",
+    "servings": "About 4 cups (4-layer 8 in cake)",
+    "prep": "15 min + 30 min cool",
+    "cook": "Heat-treat flour at 300°F",
+    "ingredients": [
+      "1½ cups (339 g) unsalted butter, room temp",
+      "2¼ cups packed light brown sugar",
+      "2 Tbsp cold heavy cream",
+      "1 tsp vanilla",
+      "1 tsp salt",
+      "2¼ cups heat-treated flour (280 g)",
+      "1 cup mini chocolate chips",
+      "½ cup mini white chocolate chips",
+      "½ cup rainbow sprinkles"
+    ],
+    "steps": [
+      "Heat-treat flour (microwave or 300°F oven) to 160°F, cool.",
+      "Beat butter and brown sugar medium-high ~1 min.",
+      "Add cream, vanilla, salt on low.",
+      "Mix in flour on low.",
+      "Mix in chips and sprinkles."
+    ],
+    "tags": [
+      "filling",
+      "cookie dough",
+      "edible",
+      "cake filling",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-caramel-without-a-candy-thermometer",
+    "title": "Caramel Sauce (no thermometer)",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/caramel-without-a-candy-thermometer/",
+    "servings": "About 1½ cups",
+    "prep": "caramel,sauce,drizzle",
+    "cook": "Warm a medium saucepan over medium heat.|Add sugar ¼ cup at a time, letting each mostly melt.|Stir until deep amber.|Heat off, whisk in butter 2 Tbsp at a time.|Stir in cream (it bubbles), then salt and vanilla.|Pour into a container and refrigerate.|To use, microwave in short bursts until pourable.",
+    "ingredients": [
+      "5 min"
+    ],
+    "steps": [
+      "Stovetop"
+    ],
+    "tags": [
+      "1 cup granulated sugar|6 Tbsp unsalted butter",
+      "room temp|¼ cup heavy cream",
+      "room temp|½ tsp salt|1 tsp vanilla (optional)",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-mango-jam",
+    "title": "Mango Freezer Jam",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/mango-jam/",
+    "servings": "About 5 cups (40 oz)",
+    "prep": "jam,mango,freezer jam",
+    "cook": "Wash and dry jars.|Cube and mash mangos, leaving small chunks. Measure 2 cups.|Mix with sugar, rest 20 min stirring now and then.|Add the whole pectin pouch.|Add lemon juice, stir hard 3 min.|Fill jars, leave ½ in headspace.|Leave at room temp 24 hr to set, then label and freeze (1 yr) or refrigerate (1 month).",
+    "ingredients": [
+      "30 min + 12 hr set"
+    ],
+    "steps": [
+      "No cook"
+    ],
+    "tags": [
+      "2 cups mashed mango (about 5 large)|4 cups granulated sugar|1 pouch (3 fl oz) liquid fruit pectin (Certo)|2 Tbsp bottled lemon juice",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-blackberry-freezer-jam",
+    "title": "Blackberry Freezer Jam",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/blackberry-freezer-jam/",
+    "servings": "About 5 cups (40 oz)",
+    "prep": "jam,blackberry,freezer jam",
+    "cook": "Wash and dry jars.|Rinse and dry berries, mash until soupy.|Measure 2 cups, stir in sugar, rest 20 min.|Add pectin and lemon juice, stir hard 3 min.|Pour into jars, ½ in headspace, cap.|Leave 24 hr at room temp, label.|Freeze up to a year or refrigerate up to a month.",
+    "ingredients": [
+      "30 min + 12 hr set"
+    ],
+    "steps": [
+      "No cook"
+    ],
+    "tags": [
+      "2 cups mashed blackberries (about 3 pints)|4 cups granulated sugar|1 pouch (3 fl oz) Certo liquid pectin|2 Tbsp bottled lemon juice",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-certo-strawberry-freezer-jam",
+    "title": "Strawberry Freezer Jam",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/certo-strawberry-freezer-jam/",
+    "servings": "About 5 cups (40 oz)",
+    "prep": "jam,strawberry,freezer jam",
+    "cook": "Wash and dry jars.|Hull and mash berries, measure exactly 2 cups.|Stir in sugar, rest 20 min.|Add full pectin pouch, then lemon juice, stir hard 3 min.|Fill jars, ½ in headspace.|Leave 24 hr at room temp, label.|Refrigerate 1 month or freeze 1 year, thaw in fridge.",
+    "ingredients": [
+      "30 min + 24 hr set"
+    ],
+    "steps": [
+      "No cook"
+    ],
+    "tags": [
+      "2 cups mashed strawberries (about 1 qt whole)|4 cups granulated sugar|1 pouch (3 fl oz) Certo liquid pectin|2 Tbsp bottled lemon juice",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
+  },
+  {
+    "id": "cs-instant-pot-apple-butter",
+    "title": "Instant Pot Apple Butter",
+    "source": "Chelsweets",
+    "sourceUrl": "https://chelsweets.com/instant-pot-apple-butter/",
+    "servings": "4-5 cups",
+    "prep": "apple butter,spread,fall,instant pot",
+    "cook": "Wash, quarter, core apples (leave peels).|Add apples, liquid, sugar, cinnamon, salt to the pot.|Lock lid, vent to sealing.|Pressure cook high 20 min.|Natural release ~15 min, then vent.|Blend smooth.|Sauté low uncovered 30-60 min, stirring, until thick.|Stir in vanilla or lemon, jar. Fridge 1 month or freezer 1 year.",
+    "ingredients": [
+      "10 min + 50 min cook"
+    ],
+    "steps": [
+      "Instant Pot"
+    ],
+    "tags": [
+      "4 lb apples",
+      "cored and quartered",
+      "peels on|¼ cup water or apple cider|½ cup packed brown sugar|2 tsp cinnamon|¼ tsp salt|2 tsp vanilla or lemon juice (optional)",
+      "dessert"
+    ],
+    "notes": "",
+    "rev": 1
   }
 ]
